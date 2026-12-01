@@ -1,0 +1,8 @@
+f	1
+ctx	c78233fa47e51cc461be2c0d30310e91
+s	/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/mylearningapp/app/src/main/java/com/tasneem/mylearningapp/MainActivity.java	2824	1796146715000	1796146721800	3e64f3a5d4ee275f674380382b1fbdea
+s	/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/mylearningapp/app/build/intermediates/android/debug/gen-build-config/com/tasneem/mylearningapp/BuildConfig.java	457	1796146720000	1796146721809	5551b1afb74ab74d1a58a93d8f56d844
+o	/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/mylearningapp/app/src/main/java/com/tasneem/mylearningapp/MainActivity.java	com/tasneem/mylearningapp/MainActivity.class
+o	/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/mylearningapp/app/build/intermediates/android/debug/gen-build-config/com/tasneem/mylearningapp/BuildConfig.java	com/tasneem/mylearningapp/BuildConfig.class
+a	com/tasneem/mylearningapp/BuildConfig.class	ebef9022585335f0f79096eb59ebdba0	N	BuildConfig
+a	com/tasneem/mylearningapp/MainActivity.class	64dfded44969ed97d13df1e207c64c03	N	MainActivity
